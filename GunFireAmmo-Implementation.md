@@ -18,7 +18,11 @@ Mode 1 requires an animationscript for functionality. It selects an image by pat
 
 Mode 2 sets the cursor. It selects a .cursor by path + current rounds. I use a python script to generate the .cursor variants, which use frames from a sheet of all cursor state. Because there can only be one cursor, this mode cannot be used for dual-wielding without assistance from a drawable.
 
-## Parameter: cursorDir0, cursorDir1, cursorDir2
+Additional parameters for configuring Mode 1:
+* _"cursorAnimOffset" : float[]_ offsets drawable by [x, y]
+* _"cursorAnimScale" : float_ scales drawable
+
+### Parameter: cursorDir0, cursorDir1, cursorDir2
 _"cursorDir" : string_
 
 Determines the cursor path for each respective cursor mode.
