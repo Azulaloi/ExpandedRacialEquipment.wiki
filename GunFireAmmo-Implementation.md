@@ -5,6 +5,14 @@ Currently, relevant properties are defined in the .activeitem, outside of the ab
 
 ### Parameter: cursorMode
 
-_"cursorMode" : string,_
+_"cursorMode" : string or int,_
 
-Values: "none", "anim", "curs" | Default: "none"
+Values: "none", "anim", "curs" or 0, 1, 2
+
+Determines the cursor type. Will default to 0. 
+Mode 1 requires an animationscript for functionality. 
+
+## Parameter: cursorDir, cursorDir1, cursorDir2
+_"cursorDir" : string_
+
+Determines cursor path. Currently different values so I can keep them all present in the file for testing. Determines the cursor path for each respective cursor mode. Mode 1 should be path to folder, ex "/cursors/anim/6/", whereas Mode 2 should be path to filename without quantity suffix or extension, ex "/cursors/6/azreticle".
