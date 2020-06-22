@@ -4,6 +4,20 @@ Currently, relevant properties are defined in the .activeitem, outside of the ab
 
 This ability requires my gun.lua at "/scripts/weapon/gun.lua". I think.  
 
+## Ammo Settings
+
+### Parameter: maxRounds
+_"maxRounds" : int_
+
+Determines maximum rounds
+
+### Parameter: rounds
+_"rounds" : int_
+
+Determines currently loaded rounds. Will default to maxRounds if not defined. Define if you want the weapon to be unloaded when first crafted, such as if in the future I add a system to consume items when reloading. This value is overwritten by the script and stored in the instance.
+
+## Cursor Settings
+
 ### Parameter: cursorMode
 
 _"cursorMode" : string or int,_
@@ -29,3 +43,23 @@ Determines the cursor path for each respective cursor mode.
 Dir 0 should be a .cursor, and is used by Mode 0 and Mode 1: ex "/cursors/azdefault.cursor"
 Dir 1 should be an image with appropriate .frames file: ex "/cursors/anim/rev6/azreticle.png"
 Dir 2 should be a path to filename without suffix: ex "/cursors/6/azreticle"
+
+# Ability Properties
+These go inside the ability config.
+
+### Parameter: defaultHanded
+_"defaultHanded" : string_
+
+Values: "one", "two"
+
+This value should be the same as "twoHanded" in the item file. "twoHanded", which is the current handedness, is overwritten by the Akimbo Altar to change handedness. They are compared by swapStance to check if the default or alternate stance set should by used.
+
+### Gunfire Parameters
+
+These are the normal GunFire parameters.
+
+* fireTime
+* baseDps
+* energyUsage
+* inaccuracy
+* projectileCount
