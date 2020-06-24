@@ -6,6 +6,8 @@ This ability requires my gun.lua at "/scripts/weapon/gun.lua". I think.
 
 ## Chamber Settings
 
+Currently I am implementing this for a pump-action behavior. Now that I've gotten this far, I wonder if perhaps this was overly complicated. Maybe instead, just an optional transition into an animation chain? The possibility of anim cancelling isn't really worth worrying about. 
+
 chamberMode determines chambering behavior.
 0: ignore chambering
 1: single chamber mode
