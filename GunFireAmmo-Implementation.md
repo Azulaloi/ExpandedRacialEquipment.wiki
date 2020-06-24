@@ -4,7 +4,25 @@ Currently, relevant properties are defined in the .activeitem, outside of the ab
 
 This ability requires my gun.lua at "/scripts/weapon/gun.lua". I think.  
 
+## Chamber Settings
+
+chamberMode determines chambering behavior.
+0: ignore chambering
+1: single chamber mode
+
+chamberAuto determines chamber action.
+0: normal
+1: move into chamber action after firing
+
+chamberStatus is the status of the chamber
+0: loaded
+1: spent
+2: clear
+
 ## Ammo Settings
+
+ammoMode determines ammo behavior.
+0: ignore ammo
 
 ### Parameter: maxRounds
 _"maxRounds" : int_
